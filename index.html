@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formation Informatique</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Formation en Initiation Informatique</h1>
+    <nav>
+      <ul>
+        <li><a href="#windows">Windows</a></li>
+        <li><a href="#word">Word</a></li>
+        <li><a href="#excel">Excel</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="windows">
+      <h2>Apprendre Windows</h2>
+      <p>Découvrez les bases de l’utilisation du système Windows.</p>
+      <button onclick="startQuiz('windows')">Quiz Windows</button>
+    </section>
+
+    <section id="word">
+      <h2>Apprendre Word</h2>
+      <p>Maîtrisez la rédaction et la mise en forme de documents.</p>
+      <button onclick="startQuiz('word')">Quiz Word</button>
+    </section>
+
+    <section id="excel">
+      <h2>Apprendre Excel</h2>
+      <p>Initiez-vous aux tableaux et aux calculs automatiques.</p>
+      <button onclick="startQuiz('excel')">Quiz Excel</button>
+    </section>
+
+    <!-- Zone d'affichage du quiz -->
+    <section id="quiz-area">
+      <h2 id="quiz-title"></h2>
+      <div id="quiz-container"></div>
+      <button id="next-btn" style="display:none;" onclick="nextQuestion()">Suivant</button>
+      <p id="result"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Formation Informatique - Bernard</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
